@@ -1,8 +1,8 @@
 The function of my app will be for media storage. The functions that are required to make that happen are:
 
-Login
-Create - Add Media
-Retrieve - Search and retrieve any media records already in the database
-Update - be able to edit any entries in my media database
-Delete - Delete unneeded records 
-Open - Open media/records if they are digital (maybe using a link to media?)
+*  Login
+*  Create - Add Media
+*  Retrieve - Search and retrieve any media records already in the database
+*  Update - be able to edit any entries in my media database
+*  Delete - Delete unneeded records 
+*  Open - Open media/records if they are digital (maybe using a link to media?)
