@@ -1,6 +1,6 @@
 The function of my app will be for media storage. The functions that are required to make that happen are:
 
-*  Login
+*  Login -User can log in to see media
 *  Create - Add Media
 *  Retrieve - Search and retrieve any media records already in the database
 *  Update - be able to edit any entries in my media database
